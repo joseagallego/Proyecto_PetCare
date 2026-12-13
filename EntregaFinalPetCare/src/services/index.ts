@@ -1,0 +1,15 @@
+export { AuthError } from './AuthError';
+export { AuthValidator, type FieldErrors, type RegisterFormValues } from './AuthValidator';
+export { ClerkUserMapper } from './ClerkUserMapper';
+export { ClerkAuthService, type ClerkPort, type ClerkAuthServiceOptions } from './ClerkAuthService';
+export { DemoAuthService, type DemoSessionState } from './DemoAuthService';
+export { ApiClient, ApiError } from './ApiClient';
+export { LocalStorageRepository, type KeyValueStorage } from './LocalStorageRepository';
+export { IdGenerator } from './IdGenerator';
+export { HttpRepository } from './HttpRepository';
+export { HttpCatalogApi } from './HttpCatalogApi';
+export { PetService, PetValidationError } from './PetService';
+export { ReminderService } from './ReminderService';
+export { TransportService, type TransportRequest } from './TransportService';
+export { LocalCatalogApi } from './LocalCatalogApi';
+export { ServiceRegistry, type AppServices } from './ServiceRegistry';
