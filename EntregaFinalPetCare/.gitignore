@@ -30,5 +30,10 @@ repomix-*.xml
 repomix-PetCare.xml
 repomix.config.json
 
+# Permitir variables de entorno públicas para evaluación (Clerk Publishable Key)
+!.env
+!.env.example
+
 # Datos generados por el backend simulado (se recrean desde server/data/seed.json)
+server/data/db.json
 
