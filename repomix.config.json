@@ -1,0 +1,25 @@
+{
+  "output": {
+    "filePath": "repomix-PetCare.xml",
+    "style": "xml",
+    "removeComments": false,
+    "showLineNumbers": false
+  },
+  "ignore": {
+    "useGitignore": true,
+    "useDefaultPatterns": true,
+    "customPatterns": [
+      "**/node_modules/**",
+      "**/.venv/**",
+      "**/Entorno_python_para__apuestas/**",
+      "**/*.xml",
+      "**/Analitica/**"
+    ]
+  },
+  "fileProcessors": [
+    {
+      "pattern": "**/*.pdf",
+      "command": "markitdown {file}"
+    }
+  ]
+}

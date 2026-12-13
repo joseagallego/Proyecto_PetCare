@@ -1,0 +1,53 @@
+{
+  "name": "petcare-entrega-final",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:web": "vite",
+    "api": "node server/index.mjs",
+    "start": "node scripts/start.mjs",
+    "build": "tsc -b && vite build",
+    "preview": "node server/index.mjs --serve",
+    "lint": "oxlint",
+    "test": "vitest run && node --test \"server/tests/*.test.mjs\"",
+    "test:web": "vitest run",
+    "test:api": "node --test \"server/tests/*.test.mjs\"",
+    "test:watch": "vitest",
+    "test:unit": "vitest run src/types src/services src/hooks",
+    "test:components": "vitest run src/components",
+    "test:integration": "vitest run src/test/App.flow",
+    "test:e2e": "vitest run src/test/Journey.e2e",
+    "coverage": "vitest run --coverage",
+    "typecheck": "tsc -b && tsc -p tsconfig.server.json",
+    "reset-data": "node -e \"require('node:fs').rmSync('server/data/db.json',{force:true});console.log('Datos de demostración reiniciados')\"",
+    "repomix": "repomix"
+  },
+  "dependencies": {
+    "@clerk/react": "^6.21.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.15",
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "@vitest/coverage-v8": "^5.1.2",
+    "@vitest/ui": "^5.1.2",
+    "jsdom": "^31.2.0",
+    "oxlint": "^1.94.0",
+    "repomix": "^1.19.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
